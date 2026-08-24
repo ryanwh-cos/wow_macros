@@ -1,0 +1,5 @@
+#showtooltip Healthstone
+/use [nomod] Major Healthstone
+/use [nomod] Greater Healthstone
+/use [nomod] Healthstone
+/script UIErrorsFrame:Clear()
