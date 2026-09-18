@@ -1,0 +1,9 @@
+#showtooltip
+/Stopcasting
+/Equip [mod:ctrl] 
+/Equip [mod:alt] Raider Shortsword of Stamina
+/Equip [mod:alt] Ancestral Orb
+/Use [mod:shift] Shiny Bauble
+/Use 16
+/Cast Fishing
+/Script UIErrorsFrame:Clear()
