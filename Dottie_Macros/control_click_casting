@@ -1,5 +1,5 @@
 #showtooltip
-/cast [mod:ctrl] Eureka
+/cast [mod:ctrl] Eureka!
 /use [mod:ctrl] 13
 /use [mod:ctrl] 14
 /cast [nomod] YourSpellName
